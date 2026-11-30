@@ -1,0 +1,53 @@
+name: Dependabot auto-merge
+
+on:
+  pull_request:
+    branches: [ main ]
+    types: [ opened, synchronize, reopened ]
+
+permissions: {}
+
+jobs:
+  automerge:
+    if: github.repository == 'StaticMCP/wikipedia-history' && github.event.pull_request.user.login == 'dependabot[bot]' && github.actor == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+    - name: Fetch Dependabot metadata
+      id: metadata
+      uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
+      with:
+        github-token: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Require status checks on main
+      id: guard
+      run: |
+        has_checks=$(gh api "repos/${GITHUB_REPOSITORY}/rules/branches/main" \
+          --jq 'any(.[]; .type == "required_status_checks" and (.parameters.required_status_checks | length > 0))')
+        if [ "$has_checks" = "true" ]; then
+          echo "enabled=true" >> "$GITHUB_OUTPUT"
+        else
+          echo "::warning::main requires no status checks, so auto-merge would merge before CI. Skipping auto-merge."
+          echo "enabled=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Auto-merge patch and minor updates
+      if: steps.guard.outputs.enabled == 'true' && (steps.metadata.outputs.update-type == 'version-update:semver-patch' || steps.metadata.outputs.update-type == 'version-update:semver-minor')
+      run: |
+        echo "Auto-merging $UPDATE_TYPE update"
+        gh pr merge --auto --squash "$PR_URL"
+      env:
+        PR_URL: ${{ github.event.pull_request.html_url }}
+        UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Leave other update types open
+      if: steps.metadata.outputs.update-type != 'version-update:semver-patch' && steps.metadata.outputs.update-type != 'version-update:semver-minor'
+      run: echo "Update type '$UPDATE_TYPE' is not patch or minor; leaving the PR open."
+      env:
+        UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
