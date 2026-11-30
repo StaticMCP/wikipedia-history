@@ -1,11 +1,82 @@
 use clap::Parser;
 use futures_util::TryStreamExt;
 use std::path::PathBuf;
+use std::time::Duration;
 use tokio_util::io::StreamReader;
 use wikipedia_core::{Article, Config, TopicFilter, generate};
 
 mod history_categorizer;
 use history_categorizer::HistoryCategorizer;
+
+const USER_AGENT: &str = concat!(
+    env!("CARGO_PKG_NAME"),
+    "/",
+    env!("CARGO_PKG_VERSION"),
+    " (",
+    env!("CARGO_PKG_REPOSITORY"),
+    ")"
+);
+
+const MAX_ATTEMPTS: u32 = 4;
+
+fn build_http_client() -> reqwest::Result<reqwest::Client> {
+    reqwest::Client::builder()
+        .user_agent(USER_AGENT)
+        .connect_timeout(Duration::from_secs(30))
+        .build()
+}
+
+fn is_retryable(err: &reqwest::Error) -> bool {
+    if err.is_connect() || err.is_timeout() || err.is_request() {
+        return true;
+    }
+    match err.status() {
+        Some(status) => {
+            status == reqwest::StatusCode::TOO_MANY_REQUESTS || status.is_server_error()
+        }
+        None => false,
+    }
+}
+
+fn backoff_delay(attempt: u32) -> Duration {
+    Duration::from_secs(5 * 2u64.pow(attempt - 1))
+}
+
+async fn fetch_with_retry(
+    client: &reqwest::Client,
+    url: &str,
+) -> Result<reqwest::Response, reqwest::Error> {
+    let mut attempt: u32 = 1;
+    loop {
+        match client
+            .get(url)
+            .send()
+            .await
+            .and_then(|r| r.error_for_status())
+        {
+            Ok(response) => {
+                let status = response.status();
+                match response.content_length() {
+                    Some(len) => println!("HTTP status: {status}, Content-Length: {len}"),
+                    None => println!("HTTP status: {status}"),
+                }
+                return Ok(response);
+            }
+            Err(err) => {
+                if attempt >= MAX_ATTEMPTS || !is_retryable(&err) {
+                    return Err(err);
+                }
+                let delay = backoff_delay(attempt);
+                eprintln!(
+                    "attempt {attempt}/{MAX_ATTEMPTS} failed: {err}; retrying in {}s",
+                    delay.as_secs()
+                );
+                tokio::time::sleep(delay).await;
+                attempt += 1;
+            }
+        }
+    }
+}
 
 #[derive(Parser)]
 #[command(
@@ -72,7 +143,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 async fn generate_from_stream(url: &str, args: &Args) -> Result<(), Box<dyn std::error::Error>> {
     println!("🌐 Streaming from URL: {url}");
 
-    let response = reqwest::get(url).await?;
+    let client = build_http_client()?;
+    let response = fetch_with_retry(&client, url).await?;
     let stream = response.bytes_stream().map_err(std::io::Error::other);
 
     let reader = StreamReader::new(stream);
@@ -123,4 +195,109 @@ async fn generate_from_stream(url: &str, args: &Args) -> Result<(), Box<dyn std:
     .await??;
 
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::{Read, Write};
+    use std::net::TcpListener;
+    use std::sync::atomic::{AtomicUsize, Ordering};
+    use std::sync::{Arc, Mutex};
+
+    #[test]
+    fn user_agent_follows_wikimedia_policy() {
+        assert!(USER_AGENT.starts_with("wikipedia-history-smg/"));
+        assert!(USER_AGENT.contains("https://github.com/staticmcp/wikipedia-history"));
+    }
+
+    #[test]
+    fn backoff_delay_is_exponential() {
+        assert_eq!(backoff_delay(1), Duration::from_secs(5));
+        assert_eq!(backoff_delay(2), Duration::from_secs(10));
+        assert_eq!(backoff_delay(3), Duration::from_secs(20));
+    }
+
+    #[test]
+    fn build_http_client_succeeds() {
+        assert!(build_http_client().is_ok());
+    }
+
+    #[tokio::test]
+    async fn no_retry_on_403_and_sends_user_agent() {
+        let listener = TcpListener::bind("127.0.0.1:0").unwrap();
+        let addr = listener.local_addr().unwrap();
+
+        let request_count = Arc::new(AtomicUsize::new(0));
+        let captured_requests = Arc::new(Mutex::new(Vec::new()));
+
+        let count_clone = Arc::clone(&request_count);
+        let captured_clone = Arc::clone(&captured_requests);
+
+        std::thread::spawn(move || {
+            for stream in listener.incoming() {
+                let mut stream = match stream {
+                    Ok(s) => s,
+                    Err(_) => break,
+                };
+                let _ = stream.set_read_timeout(Some(Duration::from_secs(5)));
+
+                let mut request = Vec::new();
+                let mut buf = [0u8; 4096];
+                loop {
+                    match stream.read(&mut buf) {
+                        Ok(0) => break,
+                        Ok(n) => {
+                            request.extend_from_slice(&buf[..n]);
+                            if request.windows(4).any(|w| w == b"\r\n\r\n") {
+                                break;
+                            }
+                        }
+                        Err(_) => break,
+                    }
+                }
+
+                captured_clone
+                    .lock()
+                    .unwrap()
+                    .push(String::from_utf8_lossy(&request).into_owned());
+                count_clone.fetch_add(1, Ordering::SeqCst);
+
+                let body = "Forbidden";
+                let response = format!(
+                    "HTTP/1.1 403 Forbidden\r\nContent-Length: {}\r\nContent-Type: text/plain\r\nConnection: close\r\n\r\n{}",
+                    body.len(),
+                    body
+                );
+                let _ = stream.write_all(response.as_bytes());
+                let _ = stream.flush();
+            }
+        });
+
+        // Bypass any HTTP_PROXY in the environment so the request reaches the local server.
+        let client = reqwest::Client::builder()
+            .user_agent(USER_AGENT)
+            .no_proxy()
+            .build()
+            .unwrap();
+        let url = format!("http://{addr}/");
+        let result = fetch_with_retry(&client, &url).await;
+
+        let err = result.expect_err("fetch_with_retry should fail on 403");
+        assert_eq!(err.status(), Some(reqwest::StatusCode::FORBIDDEN));
+        assert_eq!(
+            request_count.load(Ordering::SeqCst),
+            1,
+            "403 must not be retried"
+        );
+
+        let requests = captured_requests.lock().unwrap();
+        assert_eq!(requests.len(), 1);
+        let request_lower = requests[0].to_lowercase();
+        assert!(
+            request_lower.contains("user-agent: wikipedia-history-smg/"),
+            "request must include a wikipedia-history-smg user-agent header, got:\n{}",
+            requests[0]
+        );
+    }
 }
