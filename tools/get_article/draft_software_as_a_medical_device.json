@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Software as a medical device\n\n----\nSoftware as a Medical Device (SaMD) is medical software intended to perform one or more medical purposes - such as diagnosis, prediction, prevention, monitoring or treatment planning -  without being part of a hardware medical device.\nThe SaMD term is recognized and used by the FDA.\nSaMD can be deployed either as a SaaS or in an on-prem environment.\nSee also\n* Medical Device Software\nReferences\n:Category:Medical software\n:Category:Medical devices"
+    }
+  ]
+}

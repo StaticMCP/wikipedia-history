@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Extempore (software)\n\n| latest release version =\n| latest release date = }}\n| typing = Dynamic, static\n| operating system = Linux, macOS, Windows\n| license = BSD 3-clause\n| file ext =\n| website =\n| implementations =\n| dialects =\n| influenced by =\n| influenced =\n| wikibooks =\n}}\nExtempore is a live coding environment focused on real-time audiovisual software development. It is designed to accommodate the demands of cyber-physical computing. Extempore consists of two integrated languages, Scheme (with extensions) and Extempore Language. It uses the LLVM cross-language compiler to achieve performant digital signal processing and related low-level features, on-the-fly. It is free and open-source software with a BSD 3-clause license.\nRelationship to Impromptu\nExtempore shares the use of Scheme syntax, real-time audiovisual emphasis and lead developer Andrew Sorensen with the older and related project Impromptu. It runs under Linux and macOS. The language bindings to Apple libraries are absent, but the environment can interface with dynamic libraries.\nReferences\nExternal links\n*"
+    }
+  ]
+}

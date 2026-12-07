@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Hammerspace (Software company)\n\nHammerspace is a data orchestration and storage software company based in California. The company develops the Hammerspace Data Platform, a software platform that creates a unified global namespace, allowing organizations to manage unstructured file data across on-premises data centers, public clouds, and edge locations without physically copying or moving files.\nHammerspace has been selected by MovieLabs, a technology research and development organization founded by major Hollywood studios, to participate in a case study for MovieLabs' \"2030 Vision\". Its data orchestration system had been developed in alignment with several of the MovieLabs 2030 principles, including enabling media assets to be created and stored directly in the cloud, allowing software applications to operate on media \"in place\" without requiring file duplication, and supporting non-destructive, iterative post-production workflows.\nIn April 2026, Hammerspace launched an AI data platform based on NVIDIA's reference design.\nReferences"
+    }
+  ]
+}

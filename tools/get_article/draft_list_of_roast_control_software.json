@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:List of Roast Control Software\n\n----\nThis is a list of Roasting Control software\nRoasting Control software\n{| class=\"wikitable sortable\"\n!Software\n!Developer\n!Core Focus\n!Operating System\n|-\n|artisan scope\n|[https://artisan-scope.org/ Open-source Community (led by Marko Luther)]\n|Real-time Profile Control||\n|-\n|Cropster\n|[https://www.cropster.com/ Cropster GmbH]\n|Full Roastery Management||\n|-\n|RoastLog\n|[https://roastlog.com/ RoastLog LLC]\n|Profile Logging & Inventory||\n|-\n|Roastmaster\n|[https://roast-master.app/ RainFrog Software]\n|Mobile Roast Tracking||\n|-\n|RoasterTools\n|[https://www.roastertools.com/ RoasterTools Inc.]\n|Inventory & Order Management||\n|-\n|Firescope\n|[https://eng.firescope.cropster.com/ Firescope Co., Ltd.]\n|Retail POS integration & café/roastery sync\n|\n|-\n|Roastlog\n|[https://www.roastlog.com/ RoastLog LLC]\n|Predictive data analytics & machine learning roasting\n|\n|-\n|}\n|\n}}\nReferences\nSee also\n* List of computer simulation software\n* Electronic control unit\n* List of Python software for engineering – NumPy, Pandas, SciPy, SimPy, Matplotlib, PyDy, SymPy,TensorFlow, PyTorch"
+    }
+  ]
+}

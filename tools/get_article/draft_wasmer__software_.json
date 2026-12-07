@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Wasmer (software)\n\n| operating system       = Linux, macOS, Windows\n| platform               = x86-64, AArch64, RISC-V\n| size                   =\n| genre                  = WebAssembly standalone runtime\n| license                = MIT License\n| website                =\n}}\nWasmer is an open-source, standalone WebAssembly (Wasm) runtime framework designed to execute WebAssembly bytecode outside of a web browser. Written primarily in the Rust programming language, it compiles source code into sandboxed binaries that run across different operating systems.\nHistory and development\nFounded in 2018 by technologist Syrus Akbary, San Francisco-based Wasmer, Inc. launched the platform to establish a universal server-side execution layer for software deployment. By utilizing standalone WebAssembly architectures, the technology was designed to run untrusted binaries at native speeds across cloud computing environments without requiring target platforms to rely on traditional, resource-heavy virtualization layers like Docker.\nLater development phases focused on performance optimization and platform usability. Significant rewrites introduced revamped application programming interfaces and new memory management systems designed to minimize engine memory footprint when running concurrent WebAssembly modules.\nReferences\n:Category:WebAssembly\n:Category:Virtual machines\n:Category:Free software written in Rust\n:Category:Cross-platform software"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Domain masking__disambig_1\n\nDomain masking or URL masking is the act of hiding the actual domain name of a website from the URL field of a user's web browser in favor of another name. There are many ways to do this, including the following examples.\n# HTML inline frame or frameset so a frame embedded in the main website actually points to some other site.\n# Internal server rewrites or aliases where web server infrastructure (such as Apache's mod_rewrite or NGINX rewrite directives) processes the URL masking entirely within a single request lifecycle. Unlike HTTP redirection, which issues a 3xx status code and forces the browser to execute a separate, secondary HTTP request, an internal rewrite maps the public-facing, masked URL directly to a hidden internal file path or a tracking proxy. Because this process happens strictly on the server side, the browser's address bar remains unchanged, successfully executing the URL mask. While this method is commonly used to protect internal URL architectures or obscure complex affiliate tracking links without performance overhead, legitimate domain masking must serve identical content to human users and search engine crawlers to avoid being penalized for \"cloaking\".\nOnce the URL is masked it displays the URL mask rather than the original URL/domain name. Masking does not affect the content of the actual website; it only covers up the original URL/domain name. Domain masking prevents users from being able to see the actual domain website, whether it be due to length or privacy/security issues.\nSee also\n*Website spoofing\n*URL shortening\n*URL redirection\nReferences"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Lens (Kubernetes software)\n\n----\nLens is a software product created in 2015 by Kontena, a Finnish startup. In 2020 the product was aquired by Mirantis. The team Lens currently offers two products, LENS k8s IDE and LENS Agents.LENS k8s IDE makes it possible to handle your Kubernetes infrastructure in a GUI.\nReferences"
+    }
+  ]
+}

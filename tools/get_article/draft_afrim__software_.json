@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Afrim (software)\n\n| latest release version = 0.7.0\n| latest release date =\n| programming language = Rust (programming language)\n| operating system = Microsoft Windows, Linux, MacOS, Android\n| genre = Input method editor\n| license = Mozilla Public License\n| website =\n}}\nAfrim is an open-source input method editor (IME) framework designed to support typing in African languages. It has been used to implement input methods for Amharic and Geʽez-script languages, and for the Clafrica-based input method used for languages written with the General Alphabet of Cameroon Languages.\nFeatures\n* Customizable datasets, independent of the underlying language\n* Not tied to a specific physical keyboard layout\n* Cross-platform (Windows, Linux, macOS, Android, web)\n* Auto-suggestion, autocorrection, and auto-completion\nHistory\nAfrim was released in April 2023 as an open-source successor to the Clafrica input method engine. It has since expanded to support additional African input methods.\nReferences\n:Category:Input methods"
+    }
+  ]
+}

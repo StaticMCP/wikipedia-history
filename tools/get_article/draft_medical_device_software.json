@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Medical Device Software\n\n----\nMedical Device Software (MDSW) is medical software intended to perform one or more medical purposes — such as diagnosis, prediction, prevention, monitoring or treatment planning.\nThe MDSW term is defined under the EU MDR and encompasses both standalone applications — wchich can run via a SaaS or as a on-prem setups — and software that drives or influences a hardware medical device.\nSee also\n* Software as a Medical Device\nReferences\n:Category:Medical software\n:Category:Medical devices"
+    }
+  ]
+}

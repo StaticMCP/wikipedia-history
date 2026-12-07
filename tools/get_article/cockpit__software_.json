@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Cockpit (software)\n\n-->\n| version_layout =\n| discontinued =\n| latest_release_version =\n| latest_release_date = }}\n| latest_preview_version =\n| latest_preview_date =\n| repo =\n| qid =\n| programming_language = JavaScript, Python, C, TypeScript, SCSS, Shell\n| middleware = React\n| engines =\n| operating_system = Linux\n| platform = Web\n| included_with =\n| predecessor =\n| successor =\n| service_name =\n| size = 13.6&nbsp;MB\n| standard =\n| language = English, Chinese, Czech, Dutch, Finnish, French, Georgian, German, Hebrew, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Slovakian, Spanish, Swedish, Turkish, Ukrainian\n| language_count =\n| language_footnote =\n| type = Remote administration\n| license = LGPL-2.1\n| website =\n}}\nCockpit is a web-based remote administration software for Linux servers. Cockpit is free, open source software released under the GNU Lesser General Public License 2.1. Sponsored by Red Hat.\nCockpit is available for Fedora Linux, Red Hat Enterprise Linux, CentOS, Debian, OpenSUSE, Arch Linux, and Ubuntu.\nCockpit uses systemd to configure and monitor parts of the system, firewalld for the firewall, PackageKit to update packages, and uses D-Bus to configure NetworkManager.\nIt can manage virtual machines and Podman containers, upgrade OSTree-based systems, manage ZFS disk partitions, and manage 389 Directory Server.\nRed Hat Enterprise Linux uses Red Hat web console which is based on Cockpit.\nReferences\nExternal links\n*\n*"
+    }
+  ]
+}

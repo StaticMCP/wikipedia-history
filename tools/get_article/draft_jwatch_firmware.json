@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:JWatch Firmware\n\n----\nJWatch Firmware is a firmware for the Pine64 PineTime created by jgm240.\nIt is based on InfiniTime and adds features such as:\n* Fitness rings\n* Sleep tracking\n* Custom vibration\n* Water lock\n* Passcode lock\n* More watch faces\nReferences"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Prophecy (software company)\n\n----\n| founded      \t=  in Palo Alto, California, United States.\n| founders     \t=\n| hq_location_city =Palo Alto, California\n| hq_location_country = United States\n| key_people =\n| products     \t= Agentic AI-assisted data preparation, analysis, and pipeline development software\n| website      \t=\n}}\nProphecy is an American software company founded in 2017 and headquartered in Palo Alto, California. The company develops software for AI-assisted data engineering and pipeline development\nHistory\nProphecy was founded in 2017 by Raj Bains, Vikas Marwaha, Maciej Szpakowski, and Rohit Bakhshi. The company raised a Series A funding round in 2022, followed by a Series B round in 2023.\nTechCrunch described Prophecy in 2022 as a low-code data-engineering platform that combined a visual interface with a code editor for developing data workflows. The publication reported that the platform generated Apache Spark code and included a transpiler for converting ETL workflows.\nBy 2023, the company had added a generative-AI tool called Data Copilot, which, according to VentureBeat and TechCrunch, could reportedly generate data-transformation pipelines from natural-language prompts, as an alternative to using the code editor or low-code visual tooling.\nIn 2025, according to SiliconANGLE, Prophecy expanded its use of AI agents for data pipeline development and introduced an accelerated deployment offering.\nAccording to TechCrunch, in 2023 Prophecy's competitors included Coalesce, Informatica, Talend, Incorta and Etleap.\nReferences\nExternal links\n*"
+    }
+  ]
+}

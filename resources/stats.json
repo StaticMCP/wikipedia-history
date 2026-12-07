@@ -1,0 +1,5 @@
+{
+  "uri": "wikipedia://stats",
+  "mimeType": "application/json",
+  "text": "{\n  \"generated_at\": \"2026-12-07 06:38:06 UTC\",\n  \"language\": \"en\",\n  \"streaming_mode\": true,\n  \"topic_filter\": \"History\",\n  \"total_articles\": 656482\n}"
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Collision avoidance (computer networking)\n\nIn computer networking and telecommunication, collision-avoidance methods try to avoid resource contention by attempting to avoid simultaneous attempts to access the same resource.\nCollision-avoidance methods include prior scheduling of timeslots, carrier-detection schemes, randomized access times, and exponential backoff after collision detection.\nSee also\n* Carrier sense multiple access with collision avoidance\n* Polling\n* Collision domain\nReferences\nExternal links\n*"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Uno (optimization software)\n\n----\n| discontinued =\n| latest release version = 2.7.4\n| latest release date =\n| status =\n| programming language = C++\n| operating system = UNIX, Linux, macOS, Microsoft Windows\n| license = MIT License\n| website =\n| repo =\n}}\nUno (Unifying Nonlinear Optimization) is a software package for solving nonconvex nonlinear optimization problems with smooth functions. It is written in C++17 and is available under the MIT license.\nUno implements a unification framework that abstracts most Lagrange-Newton methods (Sequential quadratic programming and Interior-point method), and allows the automatic combination of a set of building blocks: strategies for reformulating the constraints, for computing steps, and for globalizing the algorithm.\nReferences"
+    }
+  ]
+}

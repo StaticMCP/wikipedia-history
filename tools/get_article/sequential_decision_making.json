@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Sequential decision making\n\nSequential decision making is a concept in control theory and operations research, which involves making a series of decisions over time to optimize an objective function, such as maximizing cumulative rewards or minimizing costs. In this framework, each decision influences subsequent choices and system outcomes, taking into account the current state, available actions, and the probabilistic nature of state transitions. This process is used for modeling and regulation of dynamic systems, especially under uncertainty, and is commonly addressed using methods like Markov decision processes (MDPs) and dynamic programming.\nApplications\nSequential decision making problems arise across a wide range of domains, including robotics and control (e.g., robot locomotion, manipulation, and autonomous navigation), dynamic resource allocation (such as inventory management and vehicle routing), and game playing, where notable successes include AlphaGo and reinforcement learning agents trained to play Atari video games. It has also been applied to clinical trial design and dynamic treatment regimes, where early patient responses inform later treatment decisions.\nReinforcement learning and optimal control are two closely related frameworks used to address sequential decision making problems; optimal control originates from control theory and applied mathematics, while reinforcement learning emerged from artificial intelligence, though the two fields have substantially converged in recent methodology.\nReferences"
+    }
+  ]
+}

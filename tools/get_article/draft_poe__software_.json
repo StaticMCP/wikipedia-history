@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Poe (software)\n\nPoe is a platform that provides access to multiple chatbots powered by generative artificial intelligence. It allows users to query several chatbots simultaneously and leverage the capabilities of the most powerful models on the market. Poe has a web version, as well as iOS, Android, and Windows apps.\nThe product was announced in December 2022 and launched to the public on February 3, 2023. Poe was made available to desktop browsers on March 4, 2023.\nPoe allows users to interact with a range of LLMs, including OpenAI's GPT series, Anthropic's Claude, Google's Gemini and Gemma, Meta's Llama and CodeLlama, Mistral, Mixtral, and Qwen. It also includes text-to-image models like Stable Diffusion and Playground.\nPoe also offers a subscription which allows users unlimited use of lightweight chatbot applications such as GPT-4o-mini and provides access, with certain limitations, to more advanced artificial intelligence models such as GPT-5.2, Gemini 3 Pro and Claude Opus. It also allows users to create and use custom chatbots.\nIn April 2024, Poe introduced a monetization system for bot creators based on a price-per-message revenue model.\nAccording to the web analytics service Semrush, the website received approximately 11.5 million visits in February 2026."
+    }
+  ]
+}

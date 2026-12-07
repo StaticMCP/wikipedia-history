@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:GodSVG (Software)\n\n}}\n| programming language = GDScript\n| engine = Godot (game engine)\n| operating system = Windows, Linux, MacOS, Android, Web\n| genre = Vector graphics editor\n| license = MIT License\n| website =\n}}GodSVG is a free and open-source vector graphics editor licensed under MIT, primarily used for technical illustrations. It lets you interact with vector shapes while editing the underlying SVG code in real-time.\nGodSVG uses a more technical approach to editing vector documents, with its user interface serving as a way to edit the code quicker, rather than abstracting away the inner workings of it.\nGodSVG doesn't use project files and instead operates directly on SVG files, without saving any project metadata. As it saves a file, it runs a customizable formatter for it.\nGodSVG can render vector documents to a selection of raster formats, such as but not limited to PNG, JPEG, and WebP. It also features some compression options for exporting optimized vector documents.\nThe project is still in early development and currently lacks a lot of features.\nName\nThe project's name is a play on Godot, the game engine the project is built with, and \"SVG\", referring to Scalar Vector Graphics\nSee also\n* Comparison of vector graphics editors\nReferences\n:Category:Free vector graphics editors\n:Category:Scalable Vector Graphics\n:Category:Cross-platform software\n:Category:Vector graphics editors for Linux\n:Category:Software using the MIT license"
+    }
+  ]
+}
