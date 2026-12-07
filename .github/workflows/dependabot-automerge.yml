@@ -36,18 +36,12 @@ jobs:
       env:
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-    - name: Auto-merge patch and minor updates
-      if: steps.guard.outputs.enabled == 'true' && (steps.metadata.outputs.update-type == 'version-update:semver-patch' || steps.metadata.outputs.update-type == 'version-update:semver-minor')
+    - name: Auto-merge all Dependabot updates
+      if: steps.guard.outputs.enabled == 'true'
       run: |
-        echo "Auto-merging $UPDATE_TYPE update"
+        echo "Auto-merging ${UPDATE_TYPE:-unknown} update"
         gh pr merge --auto --squash "$PR_URL"
       env:
         PR_URL: ${{ github.event.pull_request.html_url }}
         UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-    - name: Leave other update types open
-      if: steps.metadata.outputs.update-type != 'version-update:semver-patch' && steps.metadata.outputs.update-type != 'version-update:semver-minor'
-      run: echo "Update type '$UPDATE_TYPE' is not patch or minor; leaving the PR open."
-      env:
-        UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
