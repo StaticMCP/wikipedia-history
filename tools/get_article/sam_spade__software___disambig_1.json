@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Sam Spade (software)__disambig_1\n\nSam Spade is a discontinued Windows network investigation tool used to help trace sources of email spam. The same name was also used for a related free web service that provided access to similar lookup tools. The utility was written by Steve Atkins in 1997 and was named after the fictional detective Sam Spade.\nThe SamSpade.org website was still available in early 2004, but later reported outage problems caused by \"blackholing of SamSpade.org by several RIRs and general heavy usage.\"\nQuery tools\nSam Spade combined several network lookup and message-analysis functions in a graphical interface. Its documented tools included DNS lookup functions, whois, traceroute, web browsing in raw HTTP form, URL decoding, email header parsing, SMTP relay checking, port scanning, and website crawling.\nAccording to the archived feature documentation, specific functions included:\n* Zone transfer, which queried a DNS server for records associated with a domain;\n* SMTP relay checking, which tested whether a mail server permitted third-party relaying;\n* Address scanning for open ports;\n* Website crawling for email addresses and offsite links;\n* Raw HTTP web browsing;\n* Searching a news server for cancel messages;\n* Fast and slow traceroute functions;\n* S-Lang scripting commands;\n* URL decoding;\n* Email header parsing.\nReferences"
+    }
+  ]
+}

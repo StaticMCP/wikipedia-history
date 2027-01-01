@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Template:Ptolemaic Kingdom sidebar\n\n| content1class =\n| heading2 = Government\n| heading2class =\n| content2 =\n| content2class =\n| heading3 = Culture\n| heading3class =\n| content3 =\n| content3class =\n| heading4 = Military\n| heading4class =\n| content4 =\n| belowclass =\n| belowstyle =\n| below =\n| navbar =\n| navbarstyle =\n| navbarfontstyle =\n| list[n]title =\n| list[n]titleclass =\n| list[n]titlestyle = basestyle =\n| expanded =\n| list[n]class =\n| list[n]style =\n| list[n]framestyle =\n| list[n]name =\n| content[n] =\n}}\nTemplateData\n}}"
+    }
+  ]
+}

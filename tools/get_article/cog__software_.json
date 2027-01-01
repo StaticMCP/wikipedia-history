@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Cog (software)\n\nCog is an open source audio player for macOS. Along with supporting most audio formats compatible with macOS's Core Audio API, Cog supports a wide array of other audio formats, along with their metadata, which are otherwise unsupported on macOS.\nAs the original project appears to be abandoned, with the website last updated in 2008, there are now several forks of the project maintained by others. In 2013, Christopher Snowhill started a fork and continues to maintain and develop it as of 2026.\nSee also\n* Comparison of audio player software\nReferences\nExternal links\n* [https://cog.losno.co/ Cog home page]\n* [https://forum.cog.losno.co/ Cog forums]"
+    }
+  ]
+}

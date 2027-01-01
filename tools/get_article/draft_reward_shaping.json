@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Reward shaping\n\nIn reinforcement learning, reward shaping is the practice of adding extra rewards to the signal that a learning agent receives from its environment in order to speed up learning. The added rewards encode knowledge about the task, such as progress towards a goal, so that the agent gets feedback before it reaches a state that the original task rewards.  The name comes from shaping in operant conditioning, in which an animal trainer rewards successive approximations of a desired behaviour.\nReferences"
+    }
+  ]
+}

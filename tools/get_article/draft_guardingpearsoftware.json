@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:GuardingPearSoftware\n\nGuardingPearSoftware\nGuardingPearSoftware is a German software development company. It develops tools and plugins for applications and games built with the Unity (game engine). The tools include security, software protection, licensing, and workflow optimization for Unity based projects.\nHistory\nGuardingPearSoftware was founded by Tim Uhlott in Münster, Germany. The company began developing tools for the Unity game engine in 2012 and was formally established in 2017. It originnally operated under the name OrangePearSoftware before rebranding as GuardingPearSoftware in 2020.\nIn 2017, it released Obfuscator, a code obfuscation tool for Unity applications designed to make reverse engineering more difficult. In 2020, the company released Anti-cheat to detect and prevent manipulation of in-game values, including memory modification. A version released in 2024 was replaced by a new version in 2026.\nReferences"
+    }
+  ]
+}

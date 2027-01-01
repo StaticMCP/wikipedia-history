@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:ForwardCom instruction set\n\nForwardCom is an experimental project for the development of a new open instruction set architecture and the corresponding open hardware and software standards for high performance microprocessors and vector processors. It is used as a sandbox for experimenting with various ways of improving performance not constrained by compatibility with existing hardware and software. It is also a high-end alternative to RISC-V and other open hardware architectures.\nReferences"
+    }
+  ]
+}

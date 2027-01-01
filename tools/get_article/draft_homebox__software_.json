@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:HomeBox (software)\n\nHomeBox is a free and open-source inventory management software available as Docker container. It is designed for home users to track and store item information and location, with an ability to create a QR code identifier. It is also lightweight, requiring only 50 MB of RAM when idle.\nHistory\nHomeBox was started in 2022 by GitHub user hay-kot, with ownership being transferred to SysAdminsMedia, a British IT group, in 2024.\nFeatures\nIn the software, each item has a location and an optional tag. Other item fields are available, such as insurance, purchase price, and serial number. Attachments can be added to an item to help with identification. HomeBox can generate and scan a QR code containing item/location information, and barcode scanning is available, though only if served through HTTPS.\nIt can export stored items, either as a Bill of Materials containing basic information, or with all item information included. It uses SQLite as its database.\nThe interface is customizable, with 29 themes available as of 2026.\nThe software is also accessible as a browser-based demo to try its features.\nReferences\nExternal links\n* [https://homebox.software Official website]"
+    }
+  ]
+}

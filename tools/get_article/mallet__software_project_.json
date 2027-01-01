@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Mallet (software project)\n\n}}\n| latest_preview_version =\n| latest_preview_date    =\n| operating_system       = Cross-platform\n| programming_language   = Java\n| type                   = Machine Learning\n| license                = Common Public License 1.0\n| website                =\n}}\nMALLET is a Java \"Machine Learning for Language Toolkit\".\nDescription\nMALLET is an integrated collection of Java code useful for statistical natural language processing, document classification, cluster analysis, information extraction, topic modeling and other machine learning applications to text.\nHistory\nMALLET was developed primarily by Andrew McCallum, of the University of Massachusetts Amherst, with assistance from graduate students and faculty from both UMASS and the University of Pennsylvania.\nSee also\nExternal links\n*"
+    }
+  ]
+}

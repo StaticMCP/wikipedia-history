@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Photo Upsampling via Latent Space Exploration\n\nPhoto Upsampling via Latent Space Exploration (PULSE) is a self-supervised super-resolution neural network developed by researchers at Duke University\nArchitecture of PULSE"
+    }
+  ]
+}

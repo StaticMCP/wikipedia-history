@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Prompt leaking\n\nPrompt leaking is a form of prompt injection in which, as the name implies, the system prompt of an AI chatbot is leaked to the user. Getting a system prompt leaked is undesirable, as SaaS companies and start-ups potentially base a product entirely on a carefully crafted prompt. If the prompt is leaked, anyone can use it without going through that company, rendering their business useless.\nhttps://aws.amazon.com/blogs/security/designing-for-the-inevitable-system-prompt-leakage-and-mitigations-in-generative-ai-applications/\ngood source\n* risks, fixes, philosophy\nNotable cases\nExternal Links\n* system_prompts_leaks by asgeirtj on Github: A crowdsourced repository of leaked system prompts of major AI providers"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "# Draft:Browser Tamer (software)\n\nBrowser Tamer is a super‑lightweight, open-source browser proxy / link router for Windows and since V6 for Linux (MacOSX version is planned too with some drafts available), that intercepts clicked links and instantly redirects them to the correct browser, profile, container, mode, or even a totally different app - based on flexible rules you control.\nBrower Tamer praises itself as AI-free, 100% humanly created software. It makes sense, as this software is designed to be used by humans only.\nReferences"
+    }
+  ]
+}
